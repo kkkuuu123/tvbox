@@ -1,5 +1,5 @@
 {
-    "spider": "./jar/1.jpg;md5;0820e221d17afac4239893ffea24e065",
+    "spider": "https://cdn.jsdelivr.net/gh/kkkuuu123/tvbox@main/jar/1.jpg;md5;0820e221d17afac4239893ffea24e065",
     "wallpaper": "./img/5.jpg",
     "logo": "./img/6.gif",
     "sites": [
